@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Enhanced Interactive Learning Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container" role="main">
+    <h2>Enhanced Interactive Learning Platform</h2>
+    <p>Select a course to start learning</p>
+
+    <div class="course-list" role="list" aria-label="Course list">
+      <!-- Courses will be dynamically loaded here-->
+    </div>
+
+    <div id="content-section" style="display:none;">
+      <iframe id="videoPlayer" src="" title="Course video player" allowfullscreen></iframe>
+
+      <div class="quiz-container" aria-live="polite">
+        <div class="progress" id="quizProgress"></div>
+        <div class="question" id="questionText"></div>
+        <div class="options" id="optionsContainer"></div>
+
+        <div id="feedbackMessage" aria-live="assertive" role="alert" class="feedback-message"></div>
+
+        <div class="nav-buttons">
+          <button id="prevBtn" aria-label="Previous question">Previous</button>
+          <button id="nextBtn" aria-label="Next question">Next</button>
+        </div>
+
+        <div class="score-board" id="scoreBoard" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
